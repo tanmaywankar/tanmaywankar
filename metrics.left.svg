@@ -123,14 +123,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="315.4466294771757" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="315.4466294771757" y="0" width="84.15639498994405" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="399.6030244671198" y="0" width="54.697567511442735" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="454.3005919785625" y="0" width="2.3429663786899098" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="456.64355835725246" y="0" width="2.2507133042986007" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="458.89427166155104" y="0" width="0.8512145374687441" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="459.7454861990198" y="0" width="0.12758403905181023" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="459.87307023807165" y="0" width="0.1269297619284676" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="316.09852587819347" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="316.09852587819347" y="0" width="83.77687252832207" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="399.8753984065155" y="0" width="54.45089635271313" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="454.32629475922863" y="0" width="2.3324002373093986" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="456.65869499653803" y="0" width="2.24056319920255" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="458.89925819574063" y="0" width="0.8473757913263131" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="459.74663398706696" y="0" width="0.12700866972223757" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="459.8736426567892" y="0" width="0.12635734321084147" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -142,8 +142,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>482 kB</div>
-                                <div>68.58%</div>
+                                <div>485 kB</div>
+                                <div>68.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -155,7 +155,7 @@
                             </div>
                             <small>
                                 <div>83.6 kB</div>
-                                <div>11.89%</div>
+                                <div>11.84%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -193,7 +193,7 @@
                             </div>
                             <small>
                                 <div>128 kB</div>
-                                <div>18.29%</div>
+                                <div>18.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -217,7 +217,7 @@
                             </div>
                             <small>
                                 <div>1.30 kB</div>
-                                <div>0.19%</div>
+                                <div>0.18%</div>
                             </small>
                         </div>
                         <div class="field language details">
